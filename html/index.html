@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Web</title>
+    <style>
+        /* Reset default browser margins to prevent unwanted scrollbars */
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #head {
+            width: 100vw;
+            height: 10vh;
+            background-color: blue;
+            /* Flexbox added here to vertically center the navigation */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            list-style: none; /* Removes the default bullet points */
+            margin: 0;
+            padding: 0;
+        }
+
+        ul li a {
+            color: white;
+            text-decoration: none;
+            font-family: sans-serif; /* Added a clean default font */
+            font-size: 18px;
+        }
+
+        /* Optional: Add a simple hover effect for better user experience */
+        ul li a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header id="head">
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    
+</body>
+</html>
